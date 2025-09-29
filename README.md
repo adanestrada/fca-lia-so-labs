@@ -65,6 +65,6 @@ o Mac.
 4. Agregar las respuestas a las preguntas del archivo: ```so_host_commands.sh```.
 
 
-## Felicidades haz concluido tu laboratorio #2
+## Felicidades haz concluido tu laboratorio #3
 Felicidades, con este laboratorio tienes las bases para poder ejecutar los laboratorios siguiente.
 
